@@ -23,7 +23,8 @@ div {
     background-color: var(--color-gray-800);
     color: var(--color-light);
     text-align: center;
-    width: 50%;
+    width: 40%;
+    min-width: 400px;
     /* margin: 20px 40px 60px 100px; */
     /* margin-bottom: 50px; */
     /* margin-block: 30px; */
@@ -71,13 +72,32 @@ ol {
     list-style: none;
 }
 
+
+li {
+    background-color: var(--color-gray-700);
+    margin-block: 16px;
+    margin-inline: auto;
+    width: 80%;
+    border-radius: 10px;
+}
+
+
 a {
+    padding-block: 16px;
     color: #fff;
     font-size: 18px;
     font-weight: 600;
     text-decoration: none;
+    display: block;
+    transition: .5s;
+    border-radius: 10px;
 }
 
 a:hover {
-    color: var(--color-green-300);
+    background-color: var(--color-green-300);
+    color: var(--color-gray-900);
+    letter-spacing: 2px;
+    font-size: 20px;
 }
+
+
